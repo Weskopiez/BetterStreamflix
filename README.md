@@ -35,9 +35,9 @@
   <a href="https://github.com/dskja/BetterStreamflix/issues">Request Feature</a>
 </p>
 
-> **Support BetterStreamflix**  
-> Personal basic costs during a tight stretch — so development can continue.  
-> Not hosting, APIs, or servers.  
+> **Support BetterStreamflix** 
+> Personal basic costs during a tight stretch — so development can continue. 
+> Not hosting, APIs, or servers. 
 > [Buy Me a Coffee](https://buymeacoffee.com/betterstreamflix) · [Patreon](https://www.patreon.com/BetterStreamflix) · [GitHub Sponsors](https://github.com/sponsors/dskja) · [Discord](https://discord.gg/R4F72rMUZ8)
 
 <details>
@@ -131,8 +131,7 @@ Do **not** wait for CI release APKs while iterating. Use a local debug install �
 ./gradlew :app:installDebug           # Android Studio equivalent
 ```
 
-Debug APK output: `app/build/outputs/apk/debug/`.  
-Debug builds skip R8 minify/shrink and use application id `com.dskja.betterstreamflix.debug`.
+Debug APK output: `app/build/outputs/apk/debug/. Debug builds skip R8 minify/shrink and use application id `com.dskja.betterstreamflix.debug`.
 
 ### When to use CI APKs
 
@@ -190,13 +189,16 @@ Thank you to the people who keep BetterStreamflix going (also listed in-app unde
 ## Credits & Authors
 
 ### Maintainer
+
 - **[dskja](https://github.com/dskja)** — BetterStreamflix
 - Telegram: [t.me/BetterStreamflix](https://t.me/BetterStreamflix)
 
 ### Upstream
+
 - **[streamflix-reborn2/streamflix](https://github.com/streamflix-reborn2/streamflix)** — Streamflix Reborn community continuation
 
 ### Original Creator
+
 - **[Lory-Stan TANASI](https://github.com/stantanasi)** — Original Streamflix project
 
 ## License
@@ -208,3 +210,4 @@ This project is licensed under the `Apache-2.0` License — see the [LICENSE](LI
   Built with respect for Streamflix Reborn and the original work<br />
   © 2026 dskja / BetterStreamflix
 </p>
+---*Last edited on 2025-12-02*
