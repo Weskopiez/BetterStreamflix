@@ -605,4 +605,25 @@
         <item name="colorSurface">@color/m3_surface</item>
     </style>
 
+    <!-- OnStream TV theme -->
+    <style name="AppTheme.Tv.OnStream" parent="AppTheme.Tv">
+        <item name="app_background_color">#121212</item>
+        <item name="colorPrimary">#00E5FF</item>
+        <item name="colorOnPrimary">#000000</item>
+        <item name="colorSurface">#121212</item>
+        <item name="colorOnSurface">#FFFFFF</item>
+        <item name="colorSecondary">#FFFFFF</item>
+        <item name="colorOnSecondary">#000000</item>
+        <item name="colorAccent">#00E5FF</item>
+        <item name="colorControlActivated">#00E5FF</item>
+        <item name="colorControlNormal">#BDBDBD</item>
+        <item name="android:textColorPrimary">#FFFFFF</item>
+        <item name="android:textColorSecondary">#BDBDBD</item>
+        <item name="android:windowBackground">@drawable/bg_splash_screen</item>
+        <item name="home_gradient_drawable">@drawable/bg_home_gradient_default</item>
+        <item name="movie_banner_gradient_drawable">@drawable/bg_movie_banner_gradient_default</item>
+        <item name="tv_show_banner_gradient_drawable">@drawable/bg_tv_show_banner_gradient_default</item>
+        <item name="category_swiper_gradient_drawable">@drawable/fg_category_swiper_default</item>
+    </style>
+
 </resources>
