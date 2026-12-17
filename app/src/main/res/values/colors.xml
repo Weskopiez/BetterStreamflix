@@ -4,8 +4,8 @@
     <color name="ic_launcher_background">#000000</color>
     <color name="ic_banner_background">#000000</color>
 
-    <!-- Colore di sfondo dinamico per TV -->
-    <color name="app_background">#181818</color>
+    <!-- OnStream TV style background -->
+    <color name="app_background">#121212</color>
     <color name="favorite_selected">#00E5FF</color>
 
     <array name="genres">
@@ -32,7 +32,7 @@
         <item>#7D4B32</item>
         <item>#503750</item>
         <item>#EB1E32</item>
-        <item>#A56752</item>
+        <item>A56752</item>
         <item>#477D95</item>
         <item>#B06239</item>
         <item>#0D73EC</item>
