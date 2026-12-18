@@ -457,7 +457,7 @@ class HomeTvFragment : Fragment() {
                     return
                 }
                 if (isBackgroundPinned || featuredChromeFocused) {
-                    swiperHandler.postDelayed(this, 8_000)
+                    swiperHandler.postDelayed(this, FeaturedTvRotation.AUTO_ADVANCE_INTERVAL_MS)
                     return
                 }
 
@@ -505,9 +505,9 @@ class HomeTvFragment : Fragment() {
                 }
 
                 appAdapter.notifyItemChanged(position, FeaturedHeroController.PAYLOAD_ROTATE)
-                swiperHandler.postDelayed(this, 8_000)
+                swiperHandler.postDelayed(this, FeaturedTvRotation.AUTO_ADVANCE_INTERVAL_MS)
             }
-        }, 8_000)
+        }, FeaturedTvRotation.AUTO_ADVANCE_INTERVAL_MS)
     }
 
     private fun syncFeaturedBackground() {

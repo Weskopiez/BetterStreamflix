@@ -307,7 +307,7 @@ class CategoryViewHolder(
             swiperProgressAnimator?.cancel()
             bar.progress = 0
             swiperProgressAnimator = android.animation.ObjectAnimator.ofInt(bar, "progress", 0, 1000)
-                .setDuration(8_000L)
+                .setDuration(FeaturedTvRotation.AUTO_ADVANCE_INTERVAL_MS)
                 .also { it.start() }
         }
         fun scheduleAdvance() {
@@ -317,7 +317,7 @@ class CategoryViewHolder(
             if (bindingAdapterPosition == RecyclerView.NO_POSITION) return
             if (!itemView.isAttachedToWindow) return
             restartAutoProgress()
-            handler.postDelayed(8_000) {
+            handler.postDelayed(FeaturedTvRotation.AUTO_ADVANCE_INTERVAL_MS) {
                 if (swiperHandler !== handler) return@postDelayed
                 if (bindingAdapterPosition == RecyclerView.NO_POSITION) return@postDelayed
                 if (!itemView.isAttachedToWindow) return@postDelayed
@@ -594,11 +594,11 @@ class CategoryViewHolder(
                 bar.progress = 0
                 swiperProgressAnimator =
                     android.animation.ObjectAnimator.ofInt(bar, "progress", 0, 1000)
-                        .setDuration(8_000L)
+                        .setDuration(FeaturedTvRotation.AUTO_ADVANCE_INTERVAL_MS)
                         .also { it.start() }
             }
         }
-        handler.postDelayed(8_000) {
+        handler.postDelayed(FeaturedTvRotation.AUTO_ADVANCE_INTERVAL_MS) {
             if (swiperHandler !== handler) return@postDelayed
             if (bindingAdapterPosition == RecyclerView.NO_POSITION) return@postDelayed
             if (!itemView.isAttachedToWindow) return@postDelayed

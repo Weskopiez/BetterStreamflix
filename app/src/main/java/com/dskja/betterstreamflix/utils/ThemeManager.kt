@@ -61,7 +61,7 @@ object ThemeManager {
             NORD_FROST -> R.style.AppTheme_NordFrost
             EMERALD_LUXE -> R.style.AppTheme_EmeraldLuxe
             RETRO_NEON -> R.style.AppTheme_RetroNeon
-            else -> R.style.AppTheme_Tv
+            else -> R.style.AppTheme_Tv_OnStream
         }
     }
 
@@ -167,9 +167,9 @@ object ThemeManager {
                 mobileNavActive = color("#C6C6C6"),
                 mobileNavInactive = color("#808080"),
                 systemBar = color("#1E2129"),
-                tvNavBackground = color("#181818"),
+                tvNavBackground = color("#121318"),
                 tvHeaderPrimary = color("#FFFFFF"),
-                tvHeaderSecondary = color("#B3FFFFFF"),
+                tvHeaderSecondary = color("#898E9A"),
             )
         }
         // OLED: black chrome surfaces, keep the selected theme's accent colors.

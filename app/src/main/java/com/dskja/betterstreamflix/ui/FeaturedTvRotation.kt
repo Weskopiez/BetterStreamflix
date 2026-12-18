@@ -10,6 +10,8 @@ import com.dskja.betterstreamflix.models.TvShow
  */
 object FeaturedTvRotation {
 
+    const val AUTO_ADVANCE_INTERVAL_MS = 10_000L
+
     fun coerceIndex(selectedIndex: Int, size: Int): Int {
         if (size <= 0) return 0
         return selectedIndex.coerceIn(0, size - 1)
